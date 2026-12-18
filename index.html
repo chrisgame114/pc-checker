@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PC Requirements Checker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🎮 Can My PC Run It?</h1>
+
+    <label for="gpu">Select your GPU:</label>
+    <select id="gpu"></select>
+
+    <label for="cpu">Select your CPU:</label>
+    <select id="cpu"></select>
+
+    <label for="ram">Select your RAM:</label>
+    <select id="ram"></select>
+
+    <label for="game">Search / Select a game:</label>
+    <input type="text" id="search" placeholder="Type to search game..." oninput="fillGames()">
+    <select id="game" size="5"></select>
+
+    <button onclick="checkPC()">Let's Check My PC</button>
+
+    <div id="gameInfo"></div>
+    <div id="result"></div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
